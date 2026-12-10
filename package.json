@@ -29,6 +29,6 @@
   },
   "dependencies": {
     "date-fns": "^4.1.0",
-    "webpack-dev-server": "^5.1.0"
+    "webpack-dev-server": "^6.2.1"
   }
 }
